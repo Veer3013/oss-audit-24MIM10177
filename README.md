@@ -1,5 +1,5 @@
 # OSS Audit — Mozilla Firefox
-**Student Name:** Veer Patnagiya   
+**Student Name:** Veer Patangiya   
 **Registration Number:** 24MIM10177 
 **Course:** Open Source Software (OSS NGMC)  
 **Chosen Software:** Mozilla Firefox  
